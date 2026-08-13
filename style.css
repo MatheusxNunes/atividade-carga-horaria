@@ -1,0 +1,46 @@
+.informacoes {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #999DAC;
+    padding: 45px;
+    border-radius: 30px;
+}
+
+body {
+    background-color: #40474E;
+}
+
+.titulo{
+    color: black;
+    background-color: #D3D3D3;
+    position: absolute; 
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px;
+    border-radius: 25px;    
+    width: 300px;
+    text-align: center;
+}
+
+.texto {
+    color: black;
+    background-color: #818080;
+    text-align: center;
+    border-radius: 25px;
+}
+
+button{
+    background-color: #A4A4A4;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+
+
