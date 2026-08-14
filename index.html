@@ -1,52 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Carga Horária</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Carga Horária e Salário</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="geral">
 
-        <div class="titulo">
-            <h2>Tabela de Carga Horária</h2>
+  <div class="main-container">
+    
+    <section class="card input-section">
+      <h2 class="section-title">Calculadora de Carga Horária</h2>
+      <p class="subtitle">Informe os dados abaixo para simular os salários</p>
+
+      <form id="calcForm">
+        <div class="input-group">
+          <label for="carga1">Carga Horária Atual (semanal)</label>
+          <input type="number" id="carga1" placeholder="Ex: 20" required step="0.5">
         </div>
 
-        <div class="informacoes">
-
-            <div class="texto">
-                <h3>Insira os dados da carga horária</h3>
-            </div>
-
-            <div class="primeiro-nome titulo-campo">
-                <label for="nome">nome</label>
-                <input type="text" id="nome" placeholder="digite seu nome">
-            </div>
-
-            <div class="email titulo-campo">
-                <label for="email">email</label>
-                <input type="email" id="email" placeholder="digite seu email" required>
-                <span id="erro-email" class="erro-email"></span>
-            </div>
-
-            <div class="email titulo-campo">
-                <label for="email">email</label>
-                <input type="email" id="email" placeholder="digite seu email" required>
-                <span id="erro-email" class="erro-email"></span>
-            </div>
-
-            <div class="cargahoraria">
-                <label for="number">Digite sua carga horário:</label>
-                <input type="text" id="number" placeholder="Insira sua carga horária">
-                <label for="senha"></label>
-            </div>
-
-            <button type="submit">Ver tabela da carga horaria</button>
+        <div class="input-group">
+          <label for="carga2">Nova Carga Horária (semanal)</label>
+          <input type="number" id="carga2" placeholder="Ex: 30" required step="0.5">
         </div>
+
+        <a href="#tabelas" class="btn-calcular">Simular e Comparar ↓</a>
+      </form>
+    </section>
+
+    <section id="tabelas" class="card output-section">
+      <h2 class="section-title text-center">Comparativo de Resultados</h2>
+
+      <div class="tables-container">
+        
+        <div class="results-table-box">
+          <div class="table-header">Cenário 1 (Atual)</div>
+          <table class="data-table">
+            <tr>
+              <td>Carga Horária</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>Salário Base</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>DSR (Bônus)</td>
+              <td class="val">---</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>Salário Bruto Total</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>FGTS (8%)</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>Imposto de Renda (27.5%)</td>
+              <td class="val">---</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="results-table-box">
+          <div class="table-header header-accent">Cenário 2 (Novo)</div>
+          <table class="data-table">
+            <tr>
+              <td>Carga Horária</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>Salário Base</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>DSR (Bônus)</td>
+              <td class="val">---</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>Salário Bruto Total</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>FGTS (8%)</td>
+              <td class="val">---</td>
+            </tr>
+            <tr>
+              <td>Imposto de Renda (27.5%)</td>
+              <td class="val">---</td>
+            </tr>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
 
 </body>
-
 </html>
